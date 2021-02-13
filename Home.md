@@ -1,5 +1,3 @@
-# RandomFill Wiki
-
 ## About
 
 RandomFill is a Bukkit/Spigot plugin that randomly replace air blocks in a parallelepiped-shaped area using a specified materials preset.
