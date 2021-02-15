@@ -1,4 +1,4 @@
-* [Home](Home.md)
+* [Home](Home)
 * Usage
 * * [Command](Command)
 * * [Scheduler](Scheduler)
