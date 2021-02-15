@@ -1,7 +1,7 @@
 * [Home](Home.md)
 * Usage
-* * [Command](Command.md)
-* * [Scheduler](Scheduler.md)
+* * [Command](Command)
+* * [Scheduler](Scheduler)
 * Configuration
-* * [Presets](Presets.md)
-* * [Schedules](Schedules.md)
+* * [Presets](Presets)
+* * [Schedules](Schedules)
